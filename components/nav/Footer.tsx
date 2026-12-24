@@ -106,7 +106,7 @@ export function Footer() {
           <span>© {YEAR} Abhishek Saxena</span>
           <div className="flex items-center gap-6">
             <Link href="/" className="hover:text-accent transition-colors">
-              AI Musings
+              AI Lab
             </Link>
             <a
               href={PORTFOLIO_URL}

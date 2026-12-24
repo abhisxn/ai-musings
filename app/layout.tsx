@@ -19,7 +19,7 @@ const manrope = Manrope({
 })
 
 export const metadata: Metadata = {
-  title: 'AI Musings',
+  title: 'AI Lab',
   description: 'Interactive AI + creative experiments by Abhishek Saxena',
 }
 

@@ -18,7 +18,7 @@ export default function ExperimentsPage() {
         variants={fadeUp}
       >
         <p className="t-caption text-fg/50">Notebook</p>
-        <h1 className="t-display text-fg mt-3">AI Musings</h1>
+        <h1 className="t-display text-fg mt-3">AI Lab</h1>
         <p className="t-body1 text-fg/70 mt-4 max-w-2xl">
           A running notebook of AI + creative experiments.
         </p>

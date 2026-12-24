@@ -10,9 +10,9 @@ describe('Nav', () => {
     expect(logo).toHaveAttribute('href', 'https://thatguyabhishek.com')
   })
 
-  it('renders the AI Musings link pointing to the app root', () => {
+  it('renders the AI Lab link pointing to the app root', () => {
     render(<Nav />)
-    const musings = screen.getAllByRole('link', { name: /ai musings/i })
+    const musings = screen.getAllByRole('link', { name: 'AI Lab' })
     expect(musings[0]).toBeVisible()
     expect(musings[0]).toHaveAttribute('href', '/')
   })
