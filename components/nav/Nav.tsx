@@ -14,7 +14,7 @@ const NAV_LINKS = [
   { label: 'About', href: `${PORTFOLIO_URL}/about` },
   { label: 'Work', href: `${PORTFOLIO_URL}/work` },
   { label: 'Awards', href: `${PORTFOLIO_URL}/awards` },
-  { label: 'AI Musings', href: '/' },
+  { label: 'AI Lab', href: '/' },
   { label: 'Contact', href: `${PORTFOLIO_URL}/contact` },
 ]
 

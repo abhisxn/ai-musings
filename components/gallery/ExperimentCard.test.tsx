@@ -13,7 +13,8 @@ describe('ExperimentCard', () => {
 
     const img = screen.getByRole('img', { name: meta.title })
     expect(img).toBeVisible()
-    expect(img).toHaveAttribute('src', assetPath(meta.thumbnail))
+    // next/image routes PNGs through the optimizer, with the path URL-encoded
+    expect(img.getAttribute('src')).toContain(encodeURIComponent(assetPath(meta.thumbnail)))
   })
 
   it('links to the flattened /[slug] route', () => {
