@@ -3,8 +3,8 @@ import meta from './meta'
 
 describe('threshold meta', () => {
   it('has thumbnail and hero image paths', () => {
-    expect(meta.thumbnail).toMatch(/^\/experiments\/threshold\/.+\.svg$/)
-    expect(meta.hero).toMatch(/^\/experiments\/threshold\/.+\.svg$/)
+    expect(meta.thumbnail).toMatch(/^\/experiments\/threshold\/.+\.png$/)
+    expect(meta.hero).toMatch(/^\/experiments\/threshold\/.+\.png$/)
   })
 
   it('has a one-sentence summary distinct from the longer description', () => {

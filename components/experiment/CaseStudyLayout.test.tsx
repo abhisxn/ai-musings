@@ -27,15 +27,19 @@ describe('CaseStudyLayout', () => {
 
   it('renders a Launch link pointing to /threshold/embed in a new tab', () => {
     render(<CaseStudyLayout meta={thresholdMeta} />)
-    const launch = screen.getByRole('link', { name: /launch/i })
-    expect(launch).toHaveAttribute('href', '/threshold/embed')
-    expect(launch).toHaveAttribute('target', '_blank')
+    // one on the hero banner, one in the sidebar
+    const links = screen.getAllByRole('link', { name: /launch/i })
+    expect(links).toHaveLength(2)
+    for (const launch of links) {
+      expect(launch).toHaveAttribute('href', '/threshold/embed')
+      expect(launch).toHaveAttribute('target', '_blank')
+    }
   })
 
   it('renders all 7 section headings', () => {
     render(<CaseStudyLayout meta={thresholdMeta} />)
     for (const section of CASE_STUDY_SECTIONS) {
-      expect(screen.getByRole('heading', { level: 2, name: section.label })).toBeInTheDocument()
+      expect(screen.getByRole('heading', { level: 2, name: new RegExp(`${section.label}$`) })).toBeInTheDocument()
     }
   })
 
